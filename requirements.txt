@@ -85,7 +85,6 @@ mypy>=0.910               # Type checking
 
 # The following repositories should be available in the parent directory:
 # - unified-lqg/
-# - artificial-gravity-field-generator/
 # - warp-bubble-optimizer/
 # - negative-energy-generator/
 # - enhanced-simulation-hardware-abstraction-framework/
